@@ -1,10 +1,10 @@
-# Rice Signature Explorer v2.2
+# Rice Signature Explorer v2.1
 
 **Cross-dataset exploration of rice transcriptional signatures**
 
 イネの発現変動シグニチャーを用いたデータセット横断型比較解析ツール
 
-![Version](https://img.shields.io/badge/version-2.2-blue)
+![Version](https://img.shields.io/badge/version-2.1-blue)
 ![Comparisons](https://img.shields.io/badge/comparisons-3009-green)
 ![Genes](https://img.shields.io/badge/RAP--DB_genes-37537-green)
 ![Data sources](https://img.shields.io/badge/data_sources-5-orange)
@@ -13,7 +13,7 @@ Developed by **Ohmori Lab**
 
 ## Access / アクセス
 
-- [Launch Rice Signature Explorer v2.2](https://5ww2cw2jb7-afk.github.io/Rice-Signature-Explorer/)
+- [Launch Rice Signature Explorer v2.1](https://5ww2cw2jb7-afk.github.io/Rice-Signature-Explorer/)
 - [Comparison Catalog — All 3,009 Comparisons / 全比較一覧](https://5ww2cw2jb7-afk.github.io/Rice-Signature-Explorer/rice_signature_ALL_3009_comparisons.html)
 - [Data Sources, Methods, Citations and Caveats / 出典・解析方法・利用上の注意](https://5ww2cw2jb7-afk.github.io/Rice-Signature-Explorer/rice_signature_sources.html)
 - [Ohmori Lab Website / 研究室ホームページ](https://ohmori-lab-website.pages.dev/)
@@ -30,9 +30,9 @@ Rice Signature Explorerは、イネの遺伝子発現変動シグニチャーを
 
 ## Reference Datasets / 参照データセット
 
-Version 2.2 integrates **3,009 reference comparisons across five data sources**, covering a union of **37,537 RAP-DB gene IDs**.
+Version 2.1 integrates **3,009 reference comparisons across five data sources**, covering a union of **37,537 RAP-DB gene IDs**.
 
-v2.2では、5種類のデータソースに由来する3,009比較を統合し、37,537種類のRAP-DB遺伝子IDを対象としています。
+v2.1では、5種類のデータソースに由来する3,009比較を統合し、37,537種類のRAP-DB遺伝子IDを対象としています。
 
 | Data source | Expression data | Comparisons |
 |---|---|---:|
@@ -195,17 +195,6 @@ PPRD / PlantRNA DB由来の815比較については、FC算出および厳密な
 
 生物学的に重要な候補については、元サンプルのメタデータおよび実験デザインを個別に確認してください。
 
-## Version History / バージョン履歴
-
-| Version | Comparisons | Description |
-|---|---:|---|
-| v1.3 | 382 | RED 2.0 and RiceXPro |
-| v2.2 extended | 3,009 | Integration of five data sources and expanded reference signatures |
-
-Version 2.2 extends the original reference collection by incorporating GEO microarray datasets, UGA/RGAP MSU7-derived comparisons and PPRD / PlantRNA DB-derived FPKM comparisons.
-
-v2.2では、従来の参照データにGEOマイクロアレイ、UGA/RGAP MSU7由来比較およびPPRD / PlantRNA DB由来FPKM比較を追加しています。
-
 ## Related Research Tools / 関連研究ツール
 
 - **CROSSA Atlas** — Exploration of functional associations among rice transcriptional responses.
@@ -224,7 +213,7 @@ If you use Rice Signature Explorer in your research, please acknowledge the appl
 
 Suggested software acknowledgment / ツールの引用表記例:
 
-> Rice Signature Explorer v2.2 (Ohmori Lab), an integrated rice transcriptional signature exploration tool based on 3,009 reference comparisons. https://github.com/5ww2cw2jb7-afk/Rice-Signature-Explorer
+> Rice Signature Explorer v2.1 (Ohmori Lab), an integrated rice transcriptional signature exploration tool based on 3,009 reference comparisons. https://github.com/5ww2cw2jb7-afk/Rice-Signature-Explorer
 
 ### Primary data resources / 主な一次データリソース
 
@@ -266,6 +255,6 @@ Informatics × Molecular Genetics & Breeding
 
 ---
 
-Rice Signature Explorer v2.2 | 3,009 reference comparisons | 37,537 RAP-DB gene IDs | 5 data sources
+Rice Signature Explorer v2.1 | 3,009 reference comparisons | 37,537 RAP-DB gene IDs | 5 data sources
 
 Developed by Ohmori Lab.
