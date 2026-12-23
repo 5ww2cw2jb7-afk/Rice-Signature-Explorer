@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rice Signature Explorer v2.2</title>
+<title>Rice Signature Explorer v2.1</title>
 <style>
 body {
   font-family: Arial, sans-serif;
@@ -20,8 +20,8 @@ progress {
 </style>
 </head>
 <body>
-<h1>Rice Signature Explorer v2.2</h1>
-<p>3,009 RNA-seq comparisons</p>
+<h1>Rice Signature Explorer v2.1</h1>
+<p>3,009 reference comparisons</p>
 <progress id="progress" value="0" max="20"></progress>
 <p id="status">Loading data...</p>
 <p>Please wait while the application loads.</p>
@@ -30,22 +30,29 @@ progress {
   const status = document.getElementById('status');
   const progress = document.getElementById('progress');
   try {
-    const parts = [];
-    for (let i = 0; i < 20; i++) {
-      const name = 'part_a' + String.fromCharCode(97 + i);
-      const response = await fetch('./data/' + name);
-      if (!response.ok) throw new Error(name);
-      parts.push(await response.blob());
-      progress.value = i + 1;
-      status.textContent = `Loading data: ${i + 1}/20 (${(i + 1) * 5}%)`;
+    const parts = new Array(20);
+    let next = 0;
+    let completed = 0;
+    async function worker() {
+      while (next < parts.length) {
+        const i = next++;
+        const name = 'part_a' + String.fromCharCode(97 + i);
+        const response = await fetch('./data/' + name);
+        if (!response.ok) throw new Error(name + ' (HTTP ' + response.status + ')');
+        parts[i] = await response.blob();
+        completed++;
+        progress.value = completed;
+        status.textContent = `Loading data: ${completed}/20 (${completed * 5}%)`;
+      }
     }
+    await Promise.all(Array.from({length: 4}, () => worker()));
     status.textContent = 'Starting application...';
     const blob = new Blob(parts, {
       type: 'text/html;charset=utf-8'
     });
     window.location.replace(URL.createObjectURL(blob));
   } catch (error) {
-    status.textContent = 'Loading failed: ' + error.message;
+    status.textContent = 'Loading failed: ' + error.message + '. Please reload the page to retry.';
   }
 })();
 </script>
