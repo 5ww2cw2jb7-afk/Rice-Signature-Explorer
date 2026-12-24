@@ -16,6 +16,7 @@ Developed by **Ohmori Lab**
 - [Launch Rice Signature Explorer v2.1](https://5ww2cw2jb7-afk.github.io/Rice-Signature-Explorer/)
 - [Comparison Catalog — All 3,009 Comparisons / 全比較一覧](https://5ww2cw2jb7-afk.github.io/Rice-Signature-Explorer/rice_signature_ALL_3009_comparisons.html)
 - [Data Sources, Methods, Citations and Caveats / 出典・解析方法・利用上の注意](https://5ww2cw2jb7-afk.github.io/Rice-Signature-Explorer/rice_signature_sources.html)
+- [License / 利用条件](LICENSE.txt)
 
 ## Overview / 概要
 
@@ -136,6 +137,7 @@ Rice-Signature-Explorer/
 ├── index.html
 ├── .nojekyll
 ├── README.md
+├── LICENSE.txt
 ├── rice_signature_sources.html
 ├── rice_signature_ALL_3009_comparisons.html
 └── data/
@@ -229,17 +231,25 @@ We gratefully acknowledge the researchers and database providers who generated, 
 
 ## Data Usage and Licensing / データ利用条件・ライセンス
 
+Rice Signature Explorer is available free of charge for non-commercial academic research and educational purposes under [LICENSE.txt](LICENSE.txt).
+
+Commercial use, modification and redistribution of the original software require prior written permission, except as otherwise permitted by applicable law or the applicable terms of the hosting platform.
+
 The original datasets, publications, derived reference matrices and application software may be subject to different rights and usage conditions.
 
-Public access to this application does not constitute additional permission to redistribute or commercially exploit third-party data.
+Public access to this application does not grant additional rights to redistribute or commercially exploit third-party data. Users must comply with the terms and citation requirements of the respective data providers.
 
-Users must comply with the terms of the respective original data providers. Reuse of laboratory-developed software and derived resources is subject to separately specified licensing terms.
+Rice Signature Explorerは、[LICENSE.txt](LICENSE.txt) に定める条件のもと、非商用の学術研究・教育目的で無償利用できます。
+
+オリジナルソフトウェアの商用利用、改変および再配布には、適用法令またはホスティングプラットフォームの利用規約により認められる場合を除き、事前の書面による許可が必要です。
 
 一次データ、原著論文、派生参照行列および解析ソフトウェアには、それぞれ異なる権利・利用条件が適用される場合があります。
 
-本ツールの公開は、第三者データの再配布や商用利用に関する追加の許可を与えるものではありません。
+本ツールの公開は、第三者データの再配布や商用利用に関する追加の権利を与えるものではありません。各データ提供元の利用規約および引用条件に従ってください。
 
-各データ提供元の利用規約および引用条件に従ってください。研究室が作成したソフトウェアおよび派生データの再利用については、別途明示されたライセンス条件が適用されます。
+For licensing inquiries / ライセンスに関するお問い合わせ:
+
+ayohmori@g.ecc.u-tokyo.ac.jp
 
 ## Developer / 開発
 
