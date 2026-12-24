@@ -16,7 +16,6 @@ Developed by **Ohmori Lab**
 - [Launch Rice Signature Explorer v2.1](https://5ww2cw2jb7-afk.github.io/Rice-Signature-Explorer/)
 - [Comparison Catalog — All 3,009 Comparisons / 全比較一覧](https://5ww2cw2jb7-afk.github.io/Rice-Signature-Explorer/rice_signature_ALL_3009_comparisons.html)
 - [Data Sources, Methods, Citations and Caveats / 出典・解析方法・利用上の注意](https://5ww2cw2jb7-afk.github.io/Rice-Signature-Explorer/rice_signature_sources.html)
-- [Ohmori Lab Website / 研究室ホームページ](https://ohmori-lab-website.pages.dev/)
 
 ## Overview / 概要
 
