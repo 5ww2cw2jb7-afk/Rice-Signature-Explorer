@@ -251,7 +251,6 @@ Informatics × Molecular Genetics & Breeding
 情報科学 × 分子遺伝学・育種学
 
 - [Laboratory Website](https://ohmori-lab-website.pages.dev/)
-- [GitHub Repository](https://github.com/5ww2cw2jb7-afk/Rice-Signature-Explorer)
 
 ---
 
