@@ -8,14 +8,18 @@
 ![Comparisons](https://img.shields.io/badge/comparisons-3009-green)
 ![Genes](https://img.shields.io/badge/RAP--DB_genes-37537-green)
 ![Data sources](https://img.shields.io/badge/data_sources-5-orange)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25662584.svg)](https://doi.org/10.5281/zenodo.25662584)
 
 Developed by **Ohmori Lab**
 
 ## Access / アクセス
 
-- [Launch Rice Signature Explorer v2.1](https://5ww2cw2jb7-afk.github.io/Rice-Signature-Explorer/)
+- [Launch Rice Signature Explorer (latest version)](https://5ww2cw2jb7-afk.github.io/Rice-Signature-Explorer/)
+- [Launch Rice Signature Explorer v2.1 (fixed version)](https://5ww2cw2jb7-afk.github.io/Rice-Signature-Explorer/v2.1/)
 - [Comparison Catalog — All 3,009 Comparisons / 全比較一覧](https://5ww2cw2jb7-afk.github.io/Rice-Signature-Explorer/rice_signature_ALL_3009_comparisons.html)
 - [Data Sources, Methods, Citations and Caveats / 出典・解析方法・利用上の注意](https://5ww2cw2jb7-afk.github.io/Rice-Signature-Explorer/rice_signature_sources.html)
+- [GitHub Release v2.1](https://github.com/5ww2cw2jb7-afk/Rice-Signature-Explorer/releases/tag/v2.1)
+- [Zenodo Archive v2.1](https://doi.org/10.5281/zenodo.25662584)
 - [License / 利用条件](LICENSE.txt)
 
 ## Overview / 概要
@@ -208,13 +212,18 @@ For additional information, visit the [Ohmori Lab Research Tools page](https://o
 
 ## Citation and Acknowledgments / 引用・謝辞
 
-If you use Rice Signature Explorer in your research, please acknowledge the application, its data integration and analytical framework, and cite the relevant original datasets and publications.
+If you use Rice Signature Explorer in your research, please cite the specific software version used, as well as the relevant original datasets and publications.
 
-研究にRice Signature Explorerを使用した場合は、本ツール、データ統合および解析手法への適切なクレジットとともに、利用した一次データおよび関連原著論文を引用してください。
+Rice Signature Explorerを研究に使用した場合は、使用したソフトウェアのバージョン、および関連する一次データと原著論文を引用してください。
 
-Suggested software acknowledgment / ツールの引用表記例:
+### Software / ソフトウェア
 
-> Rice Signature Explorer v2.1 (Ohmori Lab), an integrated rice transcriptional signature exploration tool based on 3,009 reference comparisons. https://github.com/5ww2cw2jb7-afk/Rice-Signature-Explorer
+Ohmori, Y. (2026).
+Rice Signature Explorer (Version v2.1) [Computer software].
+Zenodo.
+https://doi.org/10.5281/zenodo.25662584
+
+Machine-readable software citation information is available in [CITATION.cff](CITATION.cff).
 
 ### Primary data resources / 主な一次データリソース
 
@@ -228,6 +237,20 @@ Suggested software acknowledgment / ツールの引用表記例:
 We gratefully acknowledge the researchers and database providers who generated, curated and made these valuable resources available.
 
 貴重なデータの作成、整備および公開に携わった研究者とデータベース提供者に感謝いたします。
+
+## Archived Versions / バージョン別アーカイブ
+
+Rice Signature Explorer releases are archived in Zenodo to support research reproducibility.
+
+研究の再現性を確保するため、Rice Signature Explorerのリリース版をZenodoに保存しています。
+
+| Version | Online Application | GitHub Release | Zenodo DOI |
+|---|---|---|---|
+| v2.1 | [Launch](https://5ww2cw2jb7-afk.github.io/Rice-Signature-Explorer/v2.1/) | [GitHub](https://github.com/5ww2cw2jb7-afk/Rice-Signature-Explorer/releases/tag/v2.1) | [10.5281/zenodo.25662584](https://doi.org/10.5281/zenodo.25662584) |
+
+For reproducibility, please cite the DOI of the specific version used.
+
+研究の再現性を確保するため、実際に使用したバージョン固有のDOIを引用してください。
 
 ## Data Usage and Licensing / データ利用条件・ライセンス
 
