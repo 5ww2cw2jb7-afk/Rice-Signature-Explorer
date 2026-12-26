@@ -9,6 +9,8 @@ authors:
     given-names: Yoshihiro
 
 version: "2.1"
+doi: "10.5281/zenodo.25662584"
+date-released: "2026-12-26"
 
 repository-code: "https://github.com/5ww2cw2jb7-afk/Rice-Signature-Explorer"
 
