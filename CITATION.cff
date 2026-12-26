@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use Rice Signature Explorer in your research, please cite the specific software version used and the relevant original data sources and publications."
+
+title: "Rice Signature Explorer"
+type: software
+
+authors:
+  - family-names: Ohmori
+    given-names: Yoshihiro
+
+version: "2.1"
+
+repository-code: "https://github.com/5ww2cw2jb7-afk/Rice-Signature-Explorer"
+
+url: "https://5ww2cw2jb7-afk.github.io/Rice-Signature-Explorer/"
+
+license-url: "https://github.com/5ww2cw2jb7-afk/Rice-Signature-Explorer/blob/main/LICENSE.txt"
+
+keywords:
+  - rice
+  - transcriptomics
+  - gene expression
+  - transcriptional signatures
+  - RNA-seq
+  - bioinformatics
